@@ -1,0 +1,8 @@
+PNG pack assembled for the user's track-selector project.
+
+Sources / basis:
+- Generic symbols: Font Awesome Free SVGs from the locally installed @fortawesome/fontawesome-free package.
+- Survey Corps / Wings of Freedom: custom, independently drawn fan-style emblem inspired by the visual idea requested by the user; not an official asset.
+- Crossed blades, thorned rose, barbed wire, teddy bear, flower-in-ruins, candle: custom SVG compositions created for this pack.
+
+All PNG files are 1024x1024 with transparent backgrounds.
