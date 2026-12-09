@@ -1,0 +1,18 @@
+# Do not commit audio files or private media archives.
+/assets/music/
+/media/
+/Media/
+/Media.zip
+*.mp3
+*.wav
+*.m4a
+*.ogg
+*.flac
+*.aac
+/*-background.webp
+# Local development
+.idea/
+*.iml
+node_modules/
+.DS_Store
+*.zip

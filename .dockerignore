@@ -1,0 +1,12 @@
+.git
+.idea
+*.zip
+README.md
+node_modules
+.DS_Store
+
+# Audio and private media archives are excluded.
+assets/music
+media
+Media
+*.mp3
